@@ -1,0 +1,17 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  font-size: 14px;
+}
+
+button {
+  align-self: flex-start;
+  padding: 6px 12px;
+  cursor: pointer;
+}
